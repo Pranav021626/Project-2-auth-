@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>STUNNING COLLECTIONS</h1>
+        <p>Explore the best products for your modern lifestyle with a touch of elegance.</p>
+        <div class="hero-btns">
+            <a href="#" class="btn-primary">SHOP NOW</a>
+            <a href="#" class="btn-secondary">LEARN MORE</a>
+        </div>
+    </div>
+</section>
+
+<section class="featured">
+    <h2 class="section-title">FEATURED PRODUCTS</h2>
+    <div class="product-grid">
+        <!-- Static placeholders for featured products -->
+        <div class="product-card">
+            <div class="product-image"><i class="fas fa-tshirt"></i></div>
+            <h3>Classic T-Shirt</h3>
+            <p>$19.99</p>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><i class="fas fa-headphones"></i></div>
+            <h3>Wireless Audio</h3>
+            <p>$89.99</p>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><i class="fas fa-laptop"></i></div>
+            <h3>Smart Laptop</h3>
+            <p>$999.99</p>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <div class="product-image"><i class="fas fa-camera"></i></div>
+            <h3>DSLR Pro</h3>
+            <p>$450.00</p>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section class="banner-cta">
+    <div class="banner-overlay">
+        <h2>JOIN OUR COMMUNITY</h2>
+        <p>Subscribe to our newsletter and get exclusive deals on the latest releases!</p>
+        <div class="cta-input">
+            <input type="email" placeholder="Enter your email...">
+            <button class="btn-cta">Subscribe</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="auth-wrapper">
+    <div class="auth-card">
+        <h2 class="auth-title">Create Your Account</h2>
+        <form method="POST">
+            {% csrf_token %}
+            <div class="auth-form-fields">
+                {{ form.as_p }}
+            </div>
+            <button type="submit" class="btn-auth">Sign Up</button>
+        </form>
+        <p class="auth-footer">Already have an account? <a href="{% url 'login' %}">Login here</a>.</p>
+    </div>
+</div>
+{% endblock %}
